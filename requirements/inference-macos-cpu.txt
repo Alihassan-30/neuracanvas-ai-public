@@ -1,0 +1,3 @@
+# Native macOS ARM64 CPU inference, Python 3.12; no CUDA or training packages.
+-r api.txt
+tensorflow==2.21.0

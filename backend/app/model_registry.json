@@ -1,0 +1,94 @@
+[
+  {
+    "id": "afhq-diffaugment-64",
+    "display_name": "AFHQ DiffAugment",
+    "path": "artifacts/checkpoints/gan_generator.keras",
+    "sha256": "33fe90f21162c48047ceb72fed6691885165b3f7190f7a3347860b43a0fd342a",
+    "dataset": "AFHQ",
+    "release_status": "default",
+    "evaluation_path": "artifacts/checkpoints/highres-r1/evaluation-045-expanded/metrics.json",
+    "evaluation_key": "baseline64"
+  },
+  {
+    "id": "afhq-r1-128",
+    "display_name": "AFHQ High Fidelity R1",
+    "path": "artifacts/checkpoints/highres-r1/generator-ema-045.keras",
+    "sha256": "38ea845a58d93d55ed858c8a51bf3bc9ae3c6016d7e266d8fe269c9c20d14d7c",
+    "dataset": "AFHQ",
+    "release_status": "experimental",
+    "evaluation_path": "artifacts/checkpoints/highres-r1/evaluation-045-expanded/metrics.json",
+    "evaluation_key": "candidate128"
+  },
+  {
+    "id": "afhq-r1-128-epoch-50",
+    "display_name": "AFHQ R1 epoch 50",
+    "path": "artifacts/checkpoints/highres-r1/generator-ema-050.keras",
+    "sha256": "5457ef9048ec33080f4145a6bcf374c1c9f897cdb699e5dd3c45ff510e052d4f",
+    "dataset": "AFHQ",
+    "release_status": "internal",
+    "evaluation_path": "artifacts/checkpoints/highres-r1/evaluation-050-expanded/metrics.json",
+    "evaluation_key": "candidate128"
+  },
+  {
+    "id": "afhq-r1-128-epoch-55",
+    "display_name": "AFHQ R1 epoch 55",
+    "path": "artifacts/checkpoints/highres-r1/generator-ema-055.keras",
+    "sha256": "ebeb11430ea7c2c019d77b7134de26092b8c3168cbeb7140ef4487afc038b6b2",
+    "dataset": "AFHQ",
+    "release_status": "internal",
+    "evaluation_path": "artifacts/checkpoints/highres-r1/evaluation-055-expanded/metrics.json",
+    "evaluation_key": "candidate128"
+  },
+  {
+    "id": "afhq-r1-128-epoch-60",
+    "display_name": "AFHQ R1 epoch 60",
+    "path": "artifacts/checkpoints/highres-r1/generator-ema-060.keras",
+    "sha256": "be6e754e14e3c89b421e157de8562622da99e67840dfd2ae656b0b0a3b8edc0c",
+    "dataset": "AFHQ",
+    "release_status": "internal",
+    "evaluation_path": "artifacts/checkpoints/highres-r1/evaluation-060-expanded/metrics.json",
+    "evaluation_key": "candidate128"
+  },
+  {
+    "id": "afhq-specialist-cat",
+    "display_name": "AFHQ Cat Specialist",
+    "path": "artifacts/checkpoints/phase5-5-cat/generator-ema-005.keras",
+    "sha256": "ac00ed6ee11a9ee1f71826a87f28909d37512273230d25917701881d987b2ae3",
+    "dataset": "AFHQ", "release_status": "experimental", "family": "afhq-specialists", "category": "cat", "comparison_role": "original", "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-cat"
+  },
+  {
+    "id": "afhq-specialist-dog",
+    "display_name": "AFHQ Dog Specialist",
+    "path": "artifacts/checkpoints/phase5-5-dog/generator-ema-005.keras",
+    "sha256": "530d2d65b3640d8de13a88005048142656e045da489613fada660effddb16a35",
+    "dataset": "AFHQ", "release_status": "experimental", "family": "afhq-specialists", "category": "dog", "comparison_role": "original", "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-dog"
+  },
+  {
+    "id": "afhq-specialist-wild",
+    "display_name": "AFHQ Wildlife Specialist",
+    "path": "artifacts/checkpoints/phase5-5-wild/generator-ema-005.keras",
+    "sha256": "a4d21dec40aa4856ce5688849f1d7db9dd0fe7a93d620e27053edd67a2e8fcb7",
+    "dataset": "AFHQ", "release_status": "experimental", "family": "afhq-specialists", "category": "wild", "comparison_role": "original", "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-wild"
+  },
+  {
+    "id": "afhq-specialist-cat-epoch-25", "display_name": "AFHQ Cat Specialist — Epoch 25",
+    "path": "artifacts/checkpoints/phase7-1-cat/generator-ema-025.keras",
+    "sha256": "0ec180778a414456152a8a2cc3c921ae9cb875a3bb65502956653d9361e8610a",
+    "dataset": "AFHQ", "release_status": "experimental", "category": "cat", "comparison_role": "optimized",
+    "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-cat-epoch-25"
+  },
+  {
+    "id": "afhq-specialist-dog-epoch-20", "display_name": "AFHQ Dog Specialist — Epoch 20",
+    "path": "artifacts/checkpoints/phase7-1-dog/generator-ema-020.keras",
+    "sha256": "dde294c11d32016ebea65ee52d7f7d7fee991926fdbe4204f3ea50bb337a46b6",
+    "dataset": "AFHQ", "release_status": "experimental", "category": "dog", "comparison_role": "optimized",
+    "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-dog-epoch-20"
+  },
+  {
+    "id": "afhq-specialist-wild-epoch-15", "display_name": "AFHQ Wildlife Specialist — Epoch 15",
+    "path": "artifacts/checkpoints/phase7-1-wild/generator-ema-015.keras",
+    "sha256": "0c7065727bf979688d87c7feb2d061a71ebb659db3d7ea5c5007dec77833af3d",
+    "dataset": "AFHQ", "release_status": "experimental", "category": "wild", "comparison_role": "optimized",
+    "evaluation_path": "backend/app/evaluations/phase7_1.json", "evaluation_key": "afhq-specialist-wild-epoch-15"
+  }
+]

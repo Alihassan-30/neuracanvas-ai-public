@@ -1,0 +1,4 @@
+-r model.txt
+tensorflow[and-cuda]==2.21.0
+tensorboard==2.22.0
+pillow==13.0.0

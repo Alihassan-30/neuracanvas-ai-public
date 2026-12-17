@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eu
+cuda_libs=$(python - <<'PY'
+import os, sysconfig
+from pathlib import Path
+print(os.pathsep.join(str(p) for p in sorted((Path(sysconfig.get_path('purelib')) / 'nvidia').glob('*/lib'))))
+PY
+)
+export LD_LIBRARY_PATH="${cuda_libs}${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}"
+exec python -m ml.gan.training.flowers "$@"

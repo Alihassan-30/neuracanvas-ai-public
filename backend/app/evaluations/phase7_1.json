@@ -1,0 +1,13 @@
+{
+  "extractor": "MobileNetV2 KID · 512 generated, seed 77102 · previously used AFHQ validation photos",
+  "generated_per_class": 512,
+  "validation_per_class": 500,
+  "models": {
+    "afhq-specialist-cat": {"sha256": "ac00ed6ee11a9ee1f71826a87f28909d37512273230d25917701881d987b2ae3", "classes": {"cat": {"kid": 0.11203575134277344}}},
+    "afhq-specialist-cat-epoch-25": {"sha256": "0ec180778a414456152a8a2cc3c921ae9cb875a3bb65502956653d9361e8610a", "classes": {"cat": {"kid": 0.0728907585144043}}},
+    "afhq-specialist-dog": {"sha256": "530d2d65b3640d8de13a88005048142656e045da489613fada660effddb16a35", "classes": {"dog": {"kid": 0.2554771900177002}}},
+    "afhq-specialist-dog-epoch-20": {"sha256": "dde294c11d32016ebea65ee52d7f7d7fee991926fdbe4204f3ea50bb337a46b6", "classes": {"dog": {"kid": 0.16149640083312988}}},
+    "afhq-specialist-wild": {"sha256": "a4d21dec40aa4856ce5688849f1d7db9dd0fe7a93d620e27053edd67a2e8fcb7", "classes": {"wild": {"kid": 0.07442665100097656}}},
+    "afhq-specialist-wild-epoch-15": {"sha256": "0c7065727bf979688d87c7feb2d061a71ebb659db3d7ea5c5007dec77833af3d", "classes": {"wild": {"kid": 0.05508875846862793}}}
+  }
+}
